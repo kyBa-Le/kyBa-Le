@@ -9,16 +9,6 @@
   <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,docker,git" />
 </p>
 
----
-
-### ⚡ About
-
-```txt
-currently  → building cool stuff
-learning   → something new every day
-interested → backend, systems & automation
-````
-
 <p align="center">
   <sub>code • learn • repeat</sub>
 </p>
