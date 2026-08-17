@@ -1,16 +1,25 @@
-## Hi there 👋
+````md
+<h1 align="center">Hi, I'm YOUR_NAME 👋</h1>
 
-<!--
-**kyBa-Le/kyBa-Le** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <i>I build things, break things, then build them better.</i>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,docker,git" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### ⚡ About
+
+```txt
+currently  → building cool stuff
+learning   → something new every day
+interested → backend, systems & automation
+````
+
+<p align="center">
+  <sub>code • learn • repeat</sub>
+</p>
+```
